@@ -1,0 +1,10 @@
+# Downloads and state
+/downloads/
+cookies.txt
+bilidownloader.toml
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

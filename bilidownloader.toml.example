@@ -1,0 +1,11 @@
+# Example configuration for bilidownloader.py
+# Copy to ./bilidownloader.toml and adjust. CLI arguments override these values.
+
+output = "./downloads"
+quality = "best"
+cookie = "./cookies.txt"
+
+yt_dlp_args = [
+  "--proxy", "http://127.0.0.1:7890",
+  "--sleep-requests", "1",
+]
